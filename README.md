@@ -1,5 +1,7 @@
 # SecureTrash (macOS)
 
+<img width="442" height="511" alt="Screen Shot 2026-12-13 at 10 45 59 PM" src="https://github.com/user-attachments/assets/174df1d2-4b2a-4384-973a-4dc282db3a07" />
+
 A native macOS "second trashcan" app for dragging and dropping files or folders to securely overwrite and permanently delete them.
 
 ## Features
@@ -27,4 +29,4 @@ swift test
 ./scripts/build_app.sh
 ```
 
-The built app bundle is output to `SecureTrash/build/SecureTrash.app`, which you can drag to `/Applications` and keep in your Dock.<img width="442" height="511" alt="Screen Shot 2026-12-13 at 10 45 59 PM" src="https://github.com/user-attachments/assets/174df1d2-4b2a-4384-973a-4dc282db3a07" />
+The built app bundle is output to `SecureTrash/build/SecureTrash.app`, which you can drag to `/Applications` and keep in your Dock.
